@@ -1,0 +1,19 @@
+/* The supplied SVG is the visual source of truth at every viewport width. */
+html:has(#bw-resume.resume-exact:not([hidden])),body:has(#bw-resume.resume-exact:not([hidden])){margin:0!important;padding:0!important;width:100%!important;max-width:none!important}
+body:has(#bw-resume.resume-exact:not([hidden])) #brand-wireframe{width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+#brand-wireframe #bw-detail:has(#bw-resume.resume-exact:not([hidden])){width:100%!important;max-width:none!important;min-width:0!important;zoom:1!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;overflow:visible!important}
+#brand-wireframe #bw-detail:has(#bw-resume.resume-exact:not([hidden]))>.nav{display:none!important}
+#brand-wireframe #bw-detail #bw-resume.resume-exact{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;background:#f4f1eb;overflow:visible!important}
+#brand-wireframe .resume-original-canvas{position:relative;width:100%;margin:0;padding:0;line-height:0}
+#brand-wireframe .resume-original-art{display:block;width:100%!important;height:auto!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;filter:none!important;transform:none!important;aspect-ratio:1366/4096}
+#brand-wireframe #bw-resume .resume-hotspot{position:absolute;display:block;z-index:2;margin:0!important;padding:0!important;min-width:0!important;min-height:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:transparent!important;cursor:pointer;transform:none!important;text-decoration:none}
+#brand-wireframe #bw-resume .resume-hotspot:focus-visible{outline:2px solid #d58a59!important;outline-offset:3px}
+#brand-wireframe #bw-resume .resume-reach{left:7.32%;top:14.30%;width:16.11%;height:1.15%}
+#brand-wireframe #bw-resume .resume-email{left:7.10%;top:94.06%;width:20%;height:.65%}
+#brand-wireframe #bw-resume .resume-phone{left:7.10%;top:94.70%;width:15%;height:.65%}
+#brand-wireframe #bw-resume .resume-github{left:7.10%;top:95.34%;width:23%;height:.65%}
+#brand-wireframe #bw-resume .resume-pdf{left:7.10%;top:97.10%;width:11.55%;height:1.14%;cursor:help}
+#brand-wireframe #bw-resume .resume-home{left:20.70%;top:97.10%;width:11.55%;height:1.14%}
+#brand-wireframe .resume-contact-anchor{position:absolute;left:0;top:85.6%;width:1px;height:1px;outline:0}
+#brand-wireframe .resume-accessible-copy{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:pre-wrap;border:0}
+#brand-wireframe .resume-pdf-notice{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:1000;background:#222;color:#fff;padding:12px 24px;border-radius:8px;font:16px/1.5 system-ui,sans-serif;box-shadow:0 4px 20px #0003}
