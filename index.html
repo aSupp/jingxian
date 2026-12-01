@@ -1941,6 +1941,8 @@ html>body{padding:0}</style>
       });
       return;
     }
+    // Standalone deployments have no host port: let the browser follow links.
+    if (hostPort == null) return;
     event.preventDefault();
     openExternal({ href });
   });
